@@ -1,0 +1,5 @@
+# macOS / IDE / build output
+.DS_Store
+.idea/
+*.iml
+target/
